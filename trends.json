@@ -1,13 +1,7 @@
 {
-  "updatedAt": "2026-12-26T05:56:59.326191+00:00",
+  "updatedAt": "2026-12-26T13:10:09.700593+00:00",
   "source": "Public RSS via GitHub Actions",
   "items": [
-    {
-      "title": "Timothée Chalamet and Zendaya's matching fashion style - Vietnam.vn",
-      "summary": "Trend Thời trang được cập nhật từ nguồn tin công khai.",
-      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHlmNEpCdVF0YklLUURreE1CR0Z5VlotZGZJQ0VQOGlXcml0dWYtLUpnMUZKVHA3TndycEdLcU9URVpVNnNURWhNU2dQeDNtekxwSFJSb1lwZm0yUkZ5Njg1RHE1VFNQRzJ6R2pyUEZTY1k4YlA4SXAycDNfT2l6UnVfaFVLMlpjLUE?oc=5",
-      "category": "Thời trang"
-    },
     {
       "title": "Christmas outfit trends - Vietnam.vn",
       "summary": "Trend Thời trang được cập nhật từ nguồn tin công khai.",
@@ -15,9 +9,15 @@
       "category": "Thời trang"
     },
     {
-      "title": "Những dấu ấn thời trang Việt tại Fashion Week Xuân Hè 2027 - Tatler Asia",
+      "title": "Timothée Chalamet and Zendaya's matching fashion style - Vietnam.vn",
       "summary": "Trend Thời trang được cập nhật từ nguồn tin công khai.",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVBrRFh6ampveTRGbnRhT3BlZ0NzTHlrUFBLdW5tQ1l3a1JaQmt0Sjh2bjFHZUtoSlBvaE1HdVBBd3hCdmxJWC04Y1l1Vk9SblJqdHM4dE1BTWI5aTJhajNaUGhrRU1FVmlJTUpBakVKYkFNaVhRdXd0dDZaaml6YnZxR0pzdDNOWDlrcnZta1RORGM?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRHlmNEpCdVF0YklLUURreE1CR0Z5VlotZGZJQ0VQOGlXcml0dWYtLUpnMUZKVHA3TndycEdLcU9URVpVNnNURWhNU2dQeDNtekxwSFJSb1lwZm0yUkZ5Njg1RHE1VFNQRzJ6R2pyUEZTY1k4YlA4SXAycDNfT2l6UnVfaFVLMlpjLUE?oc=5",
+      "category": "Thời trang"
+    },
+    {
+      "title": "Sự trỗi dậy của thị trường thời trang secondhand: Cơ hội và thách thức đối với các thương hiệu Việt Nam - Chuyên trang Nghiên cứu Kinh tế-Tài chính",
+      "summary": "Trend Thời trang được cập nhật từ nguồn tin công khai.",
+      "source": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTVRtWml5UWRRZXFwTndfbU5RUllicndqSkdIcTJBaGNvRDVFd25IZU45Y1UyWUNyVTBwanQzbnBFRDhBZlpKNy1xYzNFVkl1N19uREhGMWRMa2VTeFBMTmhvRG16UTAyMUdGQTNBWU9ZcXVQU19WNGV4V3NEVVhxSllmUGs5UzA1dGtOUHduYWIyZk5OWEdWc2Rvdkg0aFJzdlhEZzExNDlYazdtXzhieXhnWHdkbmY4UzZBcUMxX3hhN19Xend6Y09XWEVRQjc5VVZlMDIzaWFXWFMtYnZwSDJjVlpmbmdweFlzMg?oc=5",
       "category": "Thời trang"
     },
     {
@@ -51,9 +51,9 @@
       "category": "Công nghệ"
     },
     {
-      "title": "Literature and art face the wave of AI innovation while preserving their identity. - Vietnam.vn",
+      "title": "Mô hình nghiên cứu các yếu tố tác động của AI đến hành vi đổi mới sáng tạo của sinh viên trong bối cảnh chuyển đổi số tại các trường đại học - Chuyên trang Nghiên cứu Kinh tế-Tài chính",
       "summary": "Trend Công nghệ được cập nhật từ nguồn tin công khai.",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOemhpcEYwdHZsdHFWaGI2djlxVFg2bGlWdlpBdktGM2M1VE1RRmE1d2M3NHQxUndma0luOXB4LTVEN2daZy0zVnhtc1V1d3IwcXAtYlYwRWlwcEtsS3F2QWM3VVhlcWdtSTNtSnEzVzdnN1RrZVkxWGt0ZXU3Y2VvRmVsdFNSaHRTaW9wOHBTZU5RaGk1X3d6VDNCbXQ0QQ?oc=5",
+      "source": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPRGt4ZGJzOFFfY3lCYlhEaFV2V3VqWnNOdHE3Y0VZS2NwYUVGTGlWczJyV0Rjd0RKdFJHN212WWVIejJGNmhxOVByTE5hT25OaXFtUWRsYnVvd3k4Y2dyUVl6ZnhZOU91N0Z6NVk5SDROUm9CM1dITkgzUWRPOTM3SW5ZQl9hQndlM20xYkk0MVpVeU1ET3RDVWk4VmZfWVc3LUdHRVM3bUtHbldZSzFXSmVUVWRDTVR1MXdfdUduQW9ReWMzb3RqQXUyUnlaR2g5UkdOc0pJS2NtcFEyM1NFMUtuQTBqR0lUUzZNYnRtNU82UElwdzQ4QTlfWGFBSDVLUmhkOXZub3ZPYkdwcW9JS3Q1OTVZLTZJZTNKdkdjOA?oc=5",
       "category": "Công nghệ"
     }
   ]
